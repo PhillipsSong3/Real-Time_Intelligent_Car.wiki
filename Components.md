@@ -6,7 +6,9 @@ Develop board with Linux operating system, for embedded programming and test wor
 
 **[PCA9685 controller](https://www.alldatasheet.com/view.jsp?Searchword=Pca9685%20datasheet&gclid=Cj0KCQjw_viWBhD8ARIsAH1mCd4iVxcLyHCAqXYmDBt533Mk-Tb57CtH5HqzuCvh20iUfUcjw4VVqRQaAlA_EALw_wcB)**
 **<br/>**
-The PCA9685 is an I²C-bus controlled 16-channel controller for PWM applications. Each output has its own 12-bit resolution (4096 steps) fixed frequency individual PWM controller that operates at a programmable frequency from a typical of 24 Hz to 1526 Hz with a duty cycle that is adjustable from 0 % to 100 %. All outputs are set to the same PWM frequency.
+The PCA9685 is an I²C-bus controlled 16-channel controller for PWM applications. <br/>
+Each output has its own 12-bit resolution (4096 steps) fixed frequency individual PWM controller that operates at a programmable frequency from a typical of 24 Hz to 1526 Hz with a duty cycle that is adjustable from 0 % to 100 %. <br/>
+All outputs are set to the same PWM frequency.
 
 **[Small car kit](https://github.com/Freenove/Freenove_4WD_Smart_Car_Kit_for_Raspberry_Pi)**
 **<br/>**
