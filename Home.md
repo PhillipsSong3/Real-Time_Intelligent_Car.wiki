@@ -1,1 +1,28 @@
-Welcome to the Real-Time_Intelligent_Car wiki!
+<p align="center">
+<img src="https://github.com/PhillipsSong3/Real-Time_Intelligent_Car/blob/main/logo.png" width="200" height="200">
+  </p>
+<br/>
+<h1 align="center">Welcome to Real-time small car Wiki!</h1>
+<p align="center">
+<br/>
+
+<p align="center">This is the wiki page of our Real-time small car project, here hard&soft ware, basic logic and user guide will be introduced</p>
+<br/>
+
+Quick way to
+<ul>
+    <li><a href="#Introduction">Introduction</a>
+    <li><a href="#Schedule">Components</a>
+    <li><a href="#Hardware">How it works and how to use</a>
+    <li><a href="#Guidance">Callback explaination</a>
+</ul>
+<br/>
+
+Contributors
+    <li>Zhengqi Song/Peng Jiang
+             Responsible for PCA9685 driver, control programming 
+    <li>Yike Hu
+             Responsible for QT creator design, interface and I2C protocol
+    <li>Dong chen
+             Responsible for kit building, test and github work 
+     
