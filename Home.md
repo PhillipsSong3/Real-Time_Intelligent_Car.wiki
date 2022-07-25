@@ -19,10 +19,10 @@ Quick way to
 <br/>
 
 Contributors
-    <li>Zhengqi Song/Peng Jiang
+    <li>Zhengqi Song/Peng Jiang<br/>
              Responsible for PCA9685 driver, control programming 
-    <li>Yike Hu
+    <li>Yike Hu<br/>
              Responsible for QT creator design, interface and I2C protocol
-    <li>Dong chen
+    <li>Dong chen<br/>
              Responsible for kit building, test and github work 
      
