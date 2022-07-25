@@ -13,3 +13,24 @@ All outputs are set to the same PWM frequency.
 **[Small car kit](https://github.com/Freenove/Freenove_4WD_Smart_Car_Kit_for_Raspberry_Pi)**
 **<br/>**
 A half-mature car kit with servo motors and various structural materials which develop board can be placed and wireless control is available. This kit is  four-wheel drive supplied by two 3.7V batteries.
+
+## Software
+
+**[Rasberry Pi OS](https://www.raspberrypi.com/software/)**
+**<br/>**
+Official develop-environment which control, protocol and UI files can be coded.<br/>
+Because of wired operation, both VNC viewer and SSH can be skipped
+
+**[QT creator](https://www.qt.io/product/development-tools)**
+**<br/>**
+For control UI interface
+
+**[Cmake](https://cmake.org/)**
+**<br/>**
+For test and package
+
+## Processflow
+<p align="center">
+<img src="https://github.com/PhillipsSong3/Real-Time_Intelligent_Car/blob/main/Processflow.png" width="450" height="600">
+  </p>
+<br/>
