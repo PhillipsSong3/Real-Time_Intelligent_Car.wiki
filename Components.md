@@ -29,6 +29,10 @@ For control UI interface
 **<br/>**
 For test and package
 
+**[I2C](https://en.wikipedia.org/wiki/I%C2%B2C)**
+**<br/>**
+Protocol of the project
+
 ## Processflow
 <p align="center">
 <img src="https://github.com/PhillipsSong3/Real-Time_Intelligent_Car/blob/main/Processflow.png" width="450" height="600">
