@@ -25,13 +25,6 @@ Because of wired operation, both VNC viewer and SSH can be skipped
 **<br/>**
 For control UI interface
 
-**[Cmake](https://cmake.org/)**
-**<br/>**
-For test and package
-
-**[I2C](https://en.wikipedia.org/wiki/I%C2%B2C)**
-**<br/>**
-Protocol of the project
 
 ## Processflow
 <p align="center">
