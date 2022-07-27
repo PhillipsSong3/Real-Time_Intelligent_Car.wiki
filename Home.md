@@ -20,9 +20,9 @@ Quick way to
 
 Contributors
     <li>Zhengqi Song/Peng Jiang<br/>
-             Responsible for PCA9685 driver, control programming 
+             Responsible for PCA9685 driver, I2C protocol to move the car
     <li>Yike Hu<br/>
-             Responsible for QT creator design, interface and I2C protocol
+             Responsible for QT creator design and socket communication
     <li>Dong chen<br/>
              Responsible for kit building, test and github work 
      
