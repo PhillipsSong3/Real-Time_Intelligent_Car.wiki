@@ -15,6 +15,8 @@ Quick way to
     <li><a href="#Schedule">Components</a>
     <li><a href="#Hardware">How it works and how to use</a>
     <li><a href="#Guidance">Realtime Responsiveness</a>
+    <li><a href="#Guidance">Unit Testing</a>
+
 </ul>
 <br/>
 
