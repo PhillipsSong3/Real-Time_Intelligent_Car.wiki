@@ -14,7 +14,7 @@ Quick way to
     <li><a href="https://github.com/PhillipsSong3/Real-Time_Intelligent_Car/wiki/Introduction">Introduction</a>
     <li><a href="#Schedule">Components</a>
     <li><a href="#Hardware">How it works and how to use</a>
-    <li><a href="#Guidance">Callback explaination</a>
+    <li><a href="#Guidance">Realtime Responsiveness</a>
 </ul>
 <br/>
 
