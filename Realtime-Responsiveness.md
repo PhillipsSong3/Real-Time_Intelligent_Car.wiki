@@ -1,3 +1,3 @@
 ## Display
 
-When all conditions are met, the control interface in the QT creator design software on Windows can drive the car forward and backward or turn left and right in real time. Its delays were not discernible to the naked eye.
+When all conditions are met, the control interface in the QT creator design software on Windows can drive the car forward and backward or turn left and right in real time. Its delays are not discernible to the naked eye. When the input signal is detected, that is, after the mouse click on the button on the UI interface is executed, the cart moves in real time. Release the mouse and the car stops moving.
