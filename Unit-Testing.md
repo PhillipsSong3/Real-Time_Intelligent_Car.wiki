@@ -1,7 +1,7 @@
 The unit test can be divided into two parts, the driver part of the cart via the I2C protocol and the remote control part via socket communication. The main test code is located in the “test” file.
 
 ## test of motor
-
+Open the terminal in Raspberry PI. Then run the motortest.cpp. The specific code to operate the file has already been shown on the home page. This test file tests all of the car's motions including forward, backward, left turn, right turn and stop. We find the car can do all the correct actions, which means that the motor part of the code including the motor code and PCA9685 drive code test are successful.
 
 
 ## test of socket communication
