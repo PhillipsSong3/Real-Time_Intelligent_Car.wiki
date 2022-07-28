@@ -10,5 +10,6 @@ Open the client project in the QT creator design software and run test_socket.cp
 After clicking connect button the interface shows that the connection was successful.
 
 <img width="254" alt="截屏2022-07-28 19 45 58" src="https://user-images.githubusercontent.com/98277076/181614491-7865f66b-b0d6-4bec-892d-f6e8c447cf46.png">
-![IMG_8356](https://user-images.githubusercontent.com/98277076/181615149-c20ca8f1-473c-4e6b-b584-f415c0a54c7f.PNG)
+
+![IMG_8356](https://user-images.githubusercontent.com/98277076/181615202-ab2e9830-d96c-488d-b69a-6a54f9debfa0.PNG)
 
