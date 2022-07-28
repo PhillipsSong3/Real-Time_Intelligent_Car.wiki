@@ -7,7 +7,7 @@ The unit test can be divided into two parts, the driver part of the cart via the
 ## test of socket communication
 
 Open the client project in the QT creator design software and run test_socket.cpp in the Raspberry Pi terminal.
-After clicking connect button the interface shows that the connection was successful.
+After clicking connect button the interface shows that the connection was successful, which turns from "OFF" to "ON" and the Raspberry Pi's terminal outputs that each step of the socket communication was successfully connected.
 
 <img width="254" alt="截屏2022-07-28 19 45 58" src="https://user-images.githubusercontent.com/98277076/181614491-7865f66b-b0d6-4bec-892d-f6e8c447cf46.png">
 
