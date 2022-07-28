@@ -9,5 +9,5 @@ The unit test can be divided into two parts, the driver part of the cart via the
 Open the client project in the QT creator design software and run test_socket.cpp in the Raspberry Pi terminal.
 After clicking connect button the interface shows that the connection was successful.
 
-![IMG_8355](https://user-images.githubusercontent.com/98277076/181613889-ce771982-270f-41ed-8e88-73aec52fdd0a.PNG)
+<img width="254" alt="截屏2022-07-28 19 45 58" src="https://user-images.githubusercontent.com/98277076/181614491-7865f66b-b0d6-4bec-892d-f6e8c447cf46.png">
 
