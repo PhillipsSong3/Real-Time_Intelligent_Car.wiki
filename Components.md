@@ -26,8 +26,3 @@ Because of wired operation, both VNC viewer and SSH can be skipped
 For control UI interface
 
 
-## Processflow
-<p align="center">
-<img src="https://github.com/PhillipsSong3/Real-Time_Intelligent_Car/blob/main/Processflow.png" width="450" height="600">
-  </p>
-<br/>
