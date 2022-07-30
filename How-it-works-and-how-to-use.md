@@ -5,4 +5,4 @@
 <br/>
 
 ## how to use
-After running the "QT_client" project in QT Creator Software, click the connect button on UI interface and run the main.cpp in the terminal of the Raspberry PI. The "OFF" on the screen will change to “ON” and now we can control the mini car with the Forward, Back, Left and Right buttons！
+After running the "QT_client" project in QT Creator Software, click the connect button on UI interface and run the main_server.cpp in the terminal of the Raspberry PI. The "OFF" on the screen will change to “ON”, which means that the remote connection is successful and now we can control the mini car with the UP, DOWN, LEFT and RIGHT buttons！
